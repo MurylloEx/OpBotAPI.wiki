@@ -9,4 +9,4 @@ End Structure
 ***
 Campos:
 
-* **Players** - Uma lista de informações contidas em estruturas **_[OpSrvUserInfo](jfgj)_**.
+* **Players** - Uma lista de informações contidas em estruturas **_[OpSrvUserInfo](https://github.com/MurylloEx/OpBotAPI/wiki/Estrutura-OpSrvUserInfo)_**.
