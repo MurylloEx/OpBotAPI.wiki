@@ -6,7 +6,7 @@ OpClntResources(ByRef s_cookies As CookieContainer,
                 ByVal OpRemoteAddr As String) As OpClntUserResources
 ```
 ***
-* ##### Essa função retorna uma estrutura retorna os recursos do usuário cliente através da estrutura **_[OpClntUserResources](jf)_**.
+* ##### Essa função retorna uma estrutura contendo os recursos do usuário cliente através da estrutura **_[OpClntUserResources](jf)_**.
 ***
 Os parâmetros exigidos são, respectivamente:
 * **s_cookies** - Uma sessão aberta no jogo. Pode ser obtida por **_[OpSrvAuth0](dhdfh)_**;
