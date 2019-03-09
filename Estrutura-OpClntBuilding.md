@@ -7,7 +7,7 @@ Public Structure OpClntBuilding
 End Structure
 ```
 ***
-* ##### Estrutura referente à um tipo de construção. Essa estrutura pode ser obtida a partir da matriz no campo **_[Buildings](https://github.com/MurylloEx/OpBotAPI/wiki/Estrutura-OpClntBuilding)_** em **_[OpClntInternalData](hdfh)_**.
+* ##### Estrutura referente à um tipo de construção. Essa estrutura pode ser obtida a partir da matriz no campo **_[Buildings](https://github.com/MurylloEx/OpBotAPI/wiki/Estrutura-OpClntBuilding)_** em **_[OpClntInternalData](https://github.com/MurylloEx/OpBotAPI/wiki/Estrutura-OpClntInternalData)_**.
 ***
 Os campos da estrutura, representam, respectivamente:
 * **State** - Estado da construção (construído ou não construído);
