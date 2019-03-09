@@ -5,3 +5,8 @@ Public Structure OpSrvInformationScheme
 End Structure
 ```
 ***
+* ##### Estrutura que armazena informações do servidor. _Essa função poderá sofrer alterações em sua declaração no futuro_.
+***
+Campos:
+
+* **Players** - Uma lista de informações contidas em estruturas **_[OpSrvUserInfo](jfgj)_**.
