@@ -1,4 +1,4 @@
-```
+```vb
 Public
 Delegate
 Sub
