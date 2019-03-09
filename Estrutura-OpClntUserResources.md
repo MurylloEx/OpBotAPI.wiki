@@ -1,4 +1,5 @@
-```vbnet
+
+```vb
 Public Structure OpClntUserResources
     Dim Oil As String
     Dim Cerosin As String
@@ -10,3 +11,22 @@ Public Structure OpClntUserResources
     Dim Points As String
 End Structure
 ```
+***
+
+* #### Estrutura que contém os valores brutos dos recursos da conta do usuário cliente. Pode ser obtido através da função _[OpClntResources](hfgh)_.
+
+***
+
+Os valores dos campos correspondem respectivamente à:
+* **Oil** - Quantidade de petróleo na conta;
+* **Cerosin** - Quantidade de querosene refinado na conta;
+* **Diesel** - Quantidade de diesel refinado na conta;
+* **Ammunition** - Quantidade de munição na conta;
+* **Money** - Dinheiro disponível na conta;
+* **Gold** - Quantidade de ouro disponível na conta;
+* **Diamonds** - Quantidade de diamantes na conta;
+* **Points** - Pontuação do jogador.
+
+***
+
+**OBS:** Os campos são do tipo **_String_** por representarem números, por vezes, exorbitantes.
