@@ -13,7 +13,7 @@ End Structure
 ```
 ***
 
-* ##### Estrutura que contém os valores brutos dos recursos da conta do usuário cliente. Pode ser obtido através da função _[OpClntResources](hfgh)_.
+* ##### Estrutura que contém os valores brutos dos recursos da conta do usuário cliente. Pode ser obtido através da função _[OpClntResources](https://github.com/MurylloEx/OpBotAPI/wiki/Fun%C3%A7%C3%A3o-OpClntResources)_.
 
 ***
 
