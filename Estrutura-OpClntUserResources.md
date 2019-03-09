@@ -13,7 +13,7 @@ End Structure
 ```
 ***
 
-* #### Estrutura que contém os valores brutos dos recursos da conta do usuário cliente. Pode ser obtido através da função _[OpClntResources](hfgh)_.
+* ##### Estrutura que contém os valores brutos dos recursos da conta do usuário cliente. Pode ser obtido através da função _[OpClntResources](hfgh)_.
 
 ***
 
