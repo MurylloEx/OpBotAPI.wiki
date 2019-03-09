@@ -9,7 +9,7 @@ End Structure
 * ##### Estrutura que simboliza uma vitória em um combate.
 ***
 Campos da estrutura:
-* **InstantOfVictories** - Instante em que a(s) derrota(s) ocorreu(ocorreram). Há uma particularidade nesse campo: _o instante é medido com uma margem de erro de dependente da taxa de atualização da função **[OpSrvUpdateInfo](dfh)**_, podendo chegar em uma margem de erro de alguns segundos apenas, até minutos;
+* **InstantOfVictories** - Instante em que a(s) vitória(s) ocorreu(ocorreram). Há uma particularidade nesse campo: _o instante é medido com uma margem de erro dependente da taxa de atualização da função **[OpSrvUpdateInfo](dfh)**_, podendo chegar à uma margem de erro de alguns segundos apenas ou até minutos;
 * **Count** - A quantidade de vitórias conquistadas próximo ao instante **_InstantOfVictories_**.
 ***
 > Essa estrutura pode ser serializada, ou seja, armazenada em binário num arquivo. Veja **_[OpSrvUserInfo](dfh)_** no campo **_LastVictories_**.
