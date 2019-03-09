@@ -8,7 +8,7 @@ Public Structure OpClntWeather
 End Structure
 ```
 ***
-* ##### Estrutura referente ao clima do país do usuário cliente. Essa estrutura pode ser obtida através do campo **_[Weather](fgfj)_** de **_[OpClntInternalData](fdhh)_**.
+* ##### Estrutura referente ao clima do país do usuário cliente. Essa estrutura pode ser obtida através do campo **_[Weather](https://github.com/MurylloEx/OpBotAPI/wiki/Estrutura-OpClntWeather)_** de **_[OpClntInternalData](fdhh)_**.
 ***
 Os valores dos campos equivalem, respectivamente à:
 * **Id** - Id do clima.
