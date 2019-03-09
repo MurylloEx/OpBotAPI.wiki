@@ -7,7 +7,7 @@ Public Structure OpClntUser
 End Structure
 ```
 ***
-* ##### Estrutura referente ao usuário cliente. Pode ser obtida através do campo **_[User](hdf)_** da estrutura **_[OpClntInternalData](hfj)_**.
+* ##### Estrutura referente ao usuário cliente. Pode ser obtida através do campo **_[User](https://github.com/MurylloEx/OpBotAPI/wiki/Estrutura-OpClntUser)_** da estrutura **_[OpClntInternalData](https://github.com/MurylloEx/OpBotAPI/wiki/Estrutura-OpClntInternalData)_**.
 ***
 Os campos representam, respectivamente:
 
